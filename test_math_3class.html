@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест по математике - 3 класс Гимназии (Вена)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            font-size: 24px;
+        }
+        h2 {
+            color: #2980b9;
+            font-size: 18px;
+            margin-top: 25px;
+            background-color: #ecf0f1;
+            padding: 8px 12px;
+            border-left: 4px solid #2980b9;
+        }
+        .task {
+            background: #fafafa;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+        .task-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #34495e;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        textarea {
+            resize: vertical;
+            height: 80px;
+        }
+        .btn-submit {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+        .btn-submit:hover {
+            background-color: #219653;
+        }
+        .footer-note {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #7f8c8d;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>4. Schularbeit aus Mathematik (Проверочный тест, 3 класс Гимназии)</h1>
+    <p>Заполните форму ниже. После нажатия кнопки «Отправить результаты», ваши ответы будут отправлены преподавателю.</p>
+    
+    <!-- Используем сервис Formspree для отправки результатов на указанный email -->
+    <form action="https://formspree.io/f/xoqzpegl" method="POST">
+        
+        <!-- Скрытое поле для перенаправления ответов на ваш email внутри Formspree, либо используется ID формы выше -->
+        <input type="hidden" name="_replyto" value="tzhuravel1975@gmail.com">
+        <input type="hidden" name="_subject" value="Результаты теста по математике: 4. Schularbeit">
+
+        <h2>Данные ученика</h2>
+        <div class="task">
+            <label>Имя и фамилия ученика:
+                <input type="text" name="Student_Name" required placeholder="Иван Иванов">
+            </label>
+            <label style="margin-top: 10px;">Класс:
+                <input type="text" name="Student_Class" value="3CD" required>
+            </label>
+        </div>
+
+        <h2>1. Линейные процессы (Lineare Wachstums- und Abnahmeprozesse)</h2>
+        
+        <div class="task">
+            <div class="task-title">Задание 1.1: Нахождение формулы и базовый расчет</div>
+            <p>В баке автомобиля находится 50 литров бензина. Во время движения машина расходует в среднем 6 литров бензина каждый час.</p>
+            <label>1) Составьте линейную функцию V(t), описывающую зависимость объема бензина от времени t (в часах):</label>
+            <input type="text" name="1.1_Formula" required placeholder="Например: V(t) = ...">
+            
+            <label style="margin-top:10px;">2) Сколько литров бензина останется в баке через 4.5 часа пути?</label>
+            <input type="text" name="1.1_Result" required placeholder="Ваш ответ...">
+        </div>
+
+        <div class="task">
+            <div class="task-title">Задание 1.2: Сравнение тарифов</div>
+            <p>Фирма А: плата за бронирование 5 евро + 2 евро за каждый час. Фирма В: без бронирования, но 3.5 евро за каждый час. При какой длительности поездки стоимость в обеих фирмах будет одинаковой?</p>
+            <textarea name="1.2_Comparison" required placeholder="Запишите уравнение и ответ..."></textarea>
+        </div>
+
+        <h2>2. Проценты и расчет вкладов (Prozent- & Zinsrechnung)</h2>
+        
+        <div class="task">
+            <div class="task-title">Задание 2.1: Скидки и налоги (Rabatt, Skonto, KESt)</div>
+            <p>Ноутбук стоит 800 евро. Магазин предлагает скидку (Rabatt) 15%. При оплате наличными покупатель получает доп. скидку (Skonto) 2% от новой цены. Капитал принес доход 400 евро, налог KESt составляет 25%.</p>
+            <label>1) Сколько в итоге заплатит покупатель за ноутбук?</label>
+            <input type="text" name="2.1_Laptop_Price" required placeholder="Ваш ответ в евро...">
+            
+            <label style="margin-top:10px;">2) Какую чистую сумму процентов получит вкладчик после вычета налога KESt?</label>
+            <input type="text" name="2.1_KESt_Net" required placeholder="Ваш ответ в евро...">
+        </div>
+
+        <div class="task">
+            <div class="task-title">Задание 2.2: Вклады и сложные проценты (Zinseszins)</div>
+            <p>Вклад 5 000 евро под 3% годовых. Какая сумма будет на счете через 3 года при схеме сложных процентов?</p>
+            <input type="text" name="2.2_Zinseszins" required placeholder="Ваш ответ...">
+        </div>
+
+        <h2>3. Теория вероятностей (Wahrscheinlichkeit)</h2>
+        
+        <div class="task">
+            <div class="task-title">Задание 3.1: Классическая вероятность Лапласа</div>
+            <p>В коробке 5 красных, 3 синих и 2 зеленых шара. Наугад вынимается один шар.</p>
+            <label>1) Какова вероятность вытянуть синий шар (в % или дроби)?</label>
+            <input type="text" name="3.1_Blue_Prob" required>
+            
+            <label style="margin-top:10px;">2) Какова вероятность вытянуть НЕ зеленый шар?</label>
+            <input type="text" name="3.1_Not_Green_Prob" required>
+        </div>
+
+        <div class="task">
+            <div class="task-title">Задание 3.2: Двухступенчатый эксперимент</div>
+            <p>Игральный кубик бросают два раза подряд. Какова вероятность того, что сумма выпавших очков будет равна точно 9?</p>
+            <input type="text" name="3.2_Dice_Sum_9" required placeholder="Ваш ответ...">
+        </div>
+
+        <h2>4. Геометрия: Призмы (Prismen — КЕINЕ Pyramiden!)</h2>
+        
+        <div class="task">
+            <div class="task-title">Задание 4.1: Поверхность и объем призмы</div>
+            <p>Прямая призма. В основании прямоугольный треугольник с катетами 6 см и 8 см (гипотенуза 10 см). Высота призмы равна 15 см.</p>
+            <label>1) Вычислите объем призмы (V):</label>
+            <input type="text" name="4.1_Volume" required placeholder="В см³...">
+            
+            <label style="margin-top:10px;">2) Вычислите полную площадь поверхности призмы (O):</label>
+            <input type="text" name="4.1_Surface_Area" required placeholder="В см²...">
+        </div>
+
+        <div class="task">
+            <div class="task-title">Задание 4.2: Масса и плотность (Masse und Dichte)</div>
+            <p>Объем призмы V = 450 см³. Она сделана из железа (плотность &rho; = 7.8 г/см³). Найдите массу призмы в килограммах.</p>
+            <input type="text" name="4.2_Mass_KG" required placeholder="Ответ в кг...">
+        </div>
+
+        <button type="submit" class="btn-submit">Отправить результаты преподавателю</button>
+        
+        <div class="footer-note">
+            Форма обработки данных использует шлюз Formspree для отправки писем на tzhuravel1975@gmail.com.
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
